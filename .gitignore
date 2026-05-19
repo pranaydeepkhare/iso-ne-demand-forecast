@@ -1,0 +1,44 @@
+# Credentials and local config
+config/local.yaml
+*.env
+.env*
+
+# Model binaries (too large for git)
+models/xgb_v1/
+models/xgb_v2/
+models/xgb_v3/
+models/xgb_v4/
+*.joblib
+*.pkl
+*.model
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Airflow
+airflow.cfg
+airflow.db
+logs/
+simple_auth_manager_passwords.json.generated
+
+# Data files
+*.parquet
+*.csv
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/

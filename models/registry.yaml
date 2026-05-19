@@ -1,0 +1,27 @@
+active_model: xgb_v4
+
+models:
+  xgb_v1:
+    weights: models/xgb_v1/model.joblib
+    features: models/xgb_v1/features.pkl
+    scaler: models/xgb_v1/scaler.pkl
+    target: LoadMw_T0
+    aug2025_rmse: 627
+
+  xgb_v3:
+    weights: models/xgb_v3/model.joblib
+    features: models/xgb_v3/features.pkl
+    scaler: models/xgb_v3/scaler.pkl
+    target: LoadMw_T+6h
+    aug2025_rmse: 730
+    may2026_rmse: 785
+
+  xgb_v4:
+    weights: models/xgb_v4/model.joblib
+    features: models/xgb_v4/features.pkl
+    scaler: models/xgb_v4/scaler.pkl
+    target: LoadMw_T+6h
+    solar_features: true
+    aug2025_rmse: 712
+    may2026_rmse: 810
+    weather_source: open_meteo_historical_forecast
